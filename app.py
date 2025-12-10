@@ -15,7 +15,7 @@ app.secret_key = secrets.token_hex(24)
 
 
 # ----------------------------------------------------
-# 4) Completar el archivo “app.py” para dar la bienvenida
+# Completar el archivo “app.py” para dar la bienvenida
 # ----------------------------------------------------
 
 @app.route("/")
@@ -27,7 +27,7 @@ def index():
 
 
 # ----------------------------------------------------
-# 2) Completar el archivo login (Ruta /login)
+# Completar el archivo login (Ruta /login)
 # ----------------------------------------------------
 
 @app.route("/login", methods=["GET", "POST"])
@@ -53,7 +53,7 @@ def login():
     return render_template('login.html', message=msg_out)
 
 # ----------------------------------------------------
-# 3) Completar el archivo “dashboard” (Ruta /dashboard)
+# Completar el archivo “dashboard” (Ruta /dashboard)
 # ----------------------------------------------------
 
 @app.route("/dashboard")
